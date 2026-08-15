@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://5244-04f085330fc40032.monkeycode-ai.online/$1"
+    }
+  ]
+}
